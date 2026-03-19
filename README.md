@@ -1,4 +1,4 @@
-# Learning_2026
+# Plotly Helper
 
 A Python project demonstrating Plotly subplot visualization with custom axis labeling.
 
