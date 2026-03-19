@@ -1,0 +1,25 @@
+[project]
+name = "learning-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.3",
+    "pandas>=2.3.3",
+    "plotly>=6.6.0",
+    "requests>=2.32.5",
+    "ruff>=0.15.6",
+    "scipy>=1.17.1",
+    "streamlit>=1.55.0",
+    "streamlit-lottie>=0.0.5",
+]
+
+[tool.ruff.lint]
+select = ["E", "ANN", "FA", "TC", "NPY", "PD", "N", "D"]
+ignore = ["D213", "D212"]
+
+# Allow fix for all enabled rules (when `--fix`) is provided.
+fixable = []
+unfixable = []
+
